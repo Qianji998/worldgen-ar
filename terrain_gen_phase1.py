@@ -31,6 +31,7 @@ import os
 import sys
 import math
 import torch
+import torch.nn as nn
 import time
 import json
 import random
